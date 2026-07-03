@@ -1,0 +1,101 @@
+{
+  "trip": { "title": "Atenas Deluxe", "travelers": ["Daniel", "Arantxa", "Eva"] },
+  "days": [
+    {
+      "date": "2026-07-08", "displayDate": "Miércoles 8, Julio", "weather": "☀️ 34°", "recommendedDeparture": "16:30",
+      "highlights": ["Llegada y Pase de 5 días", "Cambio de Guardia", "Cena en 360 Bar"],
+      "steps": [
+        { "time": "10:30", "icon": "🥐", "title": "Despertar y Brunch", "desc": "Toma de contacto suave. Relajaos por Kypseli." },
+        { "time": "16:30", "icon": "🚌", "title": "Trayecto al centro", "desc": "<strong>OPCIÓN A (Recomendada):</strong> Comprad la 'Ath.ena Ticket de 5 días' (8,20€). Trolebús (Líneas 2, 4, 11) a Plaza Syntagma. Tarda 20-25 min.<br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow directo a Syntagma (~6-8€, 15 min)." },
+        { "time": "17:15", "icon": "📍", "title": "Syntagma y Parlamento", "desc": "Presenciad el clásico cambio de guardia de los Evzones.", "history": "La Plaza Syntagma significa 'Plaza de la Constitución'. En 1843, el pueblo se levantó aquí para exigir una constitución al primer rey de Grecia, Otón I.", "links": [{"text": "📍 Ver Mapa", "url": "https://goo.gl/maps/1qS8GvX5wK9sXzBf6"}] },
+        { "time": "19:40", "icon": "🚶", "title": "Paseo a la cena", "desc": "Bajad por la calle Ermou hacia Monastiraki (15 mins)." },
+        { "time": "20:00", "icon": "🍸", "title": "Cena en 360 Bar", "desc": "Reserva confirmada. Vistas a la Acrópolis.", "links": [{"text": "📍 Mapa", "url": "https://goo.gl/maps/14qS8GvX5wK9sXzBf6"}] },
+        { "time": "22:30", "icon": "🚕", "title": "Regreso a casa", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> Trolebús desde Omonia a Kypseli (20 min).<br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow desde Monastiraki a Kypseli (~5-7€, 10 min)." }
+      ]
+    },
+    {
+      "date": "2026-07-09", "displayDate": "Jueves 9, Julio", "weather": "☀️ 35°", "recommendedDeparture": "08:45",
+      "highlights": ["Museo Acrópolis", "Scholarchio", "Acrópolis Épica"],
+      "steps": [
+        { "time": "07:30", "icon": "⏰", "title": "Diana y Desayuno", "desc": "Toca madrugar para aprovechar el día." },
+        { "time": "08:45", "icon": "🚇", "title": "Trayecto al Museo", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> Trolebús a Victoria > M1 a Omonia > M2 a Akropoli (35 min).<br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow directo (~8-10€, 20 min)." },
+        { "time": "09:30", "icon": "🏛️", "title": "Museo de la Acrópolis", "desc": "Tickets: Eva pide el suyo GRATIS en la taquilla física con su carnet universitario. Resto online.", "history": "Diseñado para tener las dimensiones exactas del Partenón. Su última planta está girada para alinearse visualmente con el templo original.", "links": [{"text": "🎟️ Tickets Oficiales", "url": "https://www.theacropolismuseum.gr/en/plan-your-visit"}] },
+        { "time": "12:30", "icon": "🍽️", "title": "Comida en Scholarchio", "desc": "Clásico en Plaka. Os traerán una bandeja para elegir platillos.", "links": [{"text": "📍 Mapa", "url": "https://goo.gl/maps/4qS8GvX5wK9sXzBf6"}] },
+        { "time": "14:15", "icon": "🚕", "title": "Vuelta al descanso", "desc": "Pedid un FreeNow (taxi) directo al apartamento por unos 6-8€." },
+        { "time": "17:30", "icon": "🚕", "title": "A la Acrópolis", "desc": "Pedid otro FreeNow con destino a 'Entrada Principal de la Acrópolis'." },
+        { "time": "18:00", "icon": "🌅", "title": "Acrópolis de Atenas", "desc": "Mejor luz y menos calor.", "history": "El Partenón no fue solo un templo a Atenea, sino también el tesoro de la liga de Delos, una iglesia y una mezquita. Sus columnas están ligeramente curvadas para corregir ilusiones ópticas.", "links": [{"text": "🎟️ Tickets Oficiales", "url": "https://hhticket.gr/"}, {"text": "📍 Entrada", "url": "https://goo.gl/maps/5qS8GvX5wK9sXzBf6"}] },
+        { "time": "20:30", "icon": "🥙", "title": "Cena post-Acrópolis", "desc": "Pasead por Makrygianni y cenad Moussaka en Kuzina o Arcadia." },
+        { "time": "22:30", "icon": "🚕", "title": "Regreso a casa", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> M2 Akropoli a Omonia > Trolebús (35 min).<br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow directo a Kypseli (~7-9€, 15 min)." }
+      ]
+    },
+    {
+      "date": "2026-07-10", "displayDate": "Viernes 10, Julio", "weather": "🌤️ 33°", "recommendedDeparture": "09:15",
+      "highlights": ["Mercado Central", "Comida Diporto", "Atardecer Licabeto"],
+      "steps": [
+        { "time": "07:15", "icon": "🎓", "title": "Universidades Eva", "desc": "Usad el Wifi del piso antes de salir para comprobar las notas." },
+        { "time": "09:15", "icon": "🚇", "title": "Trayecto al centro", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> Trolebús a Victoria > M1 a Monastiraki (25 min).<br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow directo (~6-8€, 15 min)." },
+        { "time": "10:00", "icon": "🛍️", "title": "Mercado Central", "desc": "Paseo por el bazar.", "history": "La 'Varvakios Agora' funciona desde 1886, sobreviviendo a guerras y crisis como el corazón del comercio ateniense." },
+        { "time": "13:30", "icon": "🍷", "title": "Diporto Agoras", "desc": "Sótano sin cartel. Autenticidad pura.", "history": "Tasca subterránea con más de 100 años alimentando a los mercaderes con guisos caseros. Un viaje en el tiempo.", "links": [{"text": "📍 Mapa", "url": "https://goo.gl/maps/6qS8GvX5wK9sXzBf6"}] },
+        { "time": "15:00", "icon": "🚕", "title": "Retirada a la base", "desc": "FreeNow (~6€) para volver al apartamento a descansar." },
+        { "time": "19:00", "icon": "🚕", "title": "Hacia el mirador", "desc": "FreeNow (~6-8€) con destino: Base del Funicular del Licabeto." },
+        { "time": "19:30", "icon": "⛰️", "title": "Monte Licabeto", "desc": "Comprad los tickets del funicular directamente en la taquilla de la calle Aristippou y disfrutad del atardecer.", "history": "La leyenda dice que Atenea dejó caer una roca del susto al recibir malas noticias. Esa roca es hoy el punto más alto de la ciudad.", "links": [{"text": "📍 Taquilla Funicular", "url": "https://goo.gl/maps/7qS8GvX5wK9sXzBf6"}] },
+        { "time": "21:00", "icon": "🍽️", "title": "Cena en Kolonaki", "desc": "Buscad 'Kalamaki Kolonaki' para comer los mejores Souvlakis." },
+        { "time": "23:00", "icon": "🚕", "title": "Regreso a casa", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> M3 Evangelismos a Syntagma > Trolebús (40 min).<br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow directo a Kypseli (~8-10€, 15 min)." }
+      ]
+    },
+    {
+      "date": "2026-07-11", "displayDate": "Sábado 11, Julio", "weather": "☀️ 31°", "recommendedDeparture": "06:15",
+      "highlights": ["Día en Hydra", "Playa Vlychos", "Sunset Restaurant"],
+      "steps": [
+        { "time": "05:30", "icon": "⏰", "title": "Súper Madrugón", "desc": "Preparar mochilas y salir." },
+        { "time": "06:15", "icon": "🚇", "title": "Al Puerto de Piraeus", "desc": "Salida obligatoria a esta hora. <strong>OPCIÓN A (Pase 5 Días):</strong> M1 en Victoria directo a Piraeus. Caminad a Puerta E9 (45 min).<br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow directo a Puerta E9 (~15-20€, 25 min)." },
+        { "time": "08:30", "icon": "🚢", "title": "Ferry a Hydra", "desc": "Embarque y viaje en alta velocidad. Comprad los tickets online.", "links": [{"text": "🎟️ Tickets Ferry", "url": "https://hellenicseaways.gr/"}] },
+        { "time": "10:00", "icon": "☕", "title": "Desayuno", "desc": "Brunch en el puerto y Farmacia Rafalia.", "history": "Hydra es la isla de los artistas. Está prohibido el tráfico rodado, por lo que todo se mueve a pie o en burro.", "links": [{"text": "📍 Rafalia", "url": "https://goo.gl/maps/3eK3T6qH3D2Z6v1r7"}] },
+        { "time": "12:30", "icon": "🚤", "title": "Taxi Acuático", "desc": "15-20€ total por viaje hasta Vlychos Beach." },
+        { "time": "14:00", "icon": "🥗", "title": "Marina's Taverna", "desc": "Comida ligera en taberna a pie de playa.", "links": [{"text": "📍 Marina's Taverna", "url": "https://goo.gl/maps/59"}] },
+        { "time": "19:00", "icon": "🌊", "title": "Cena en Sunset Restaurant", "desc": "Reserva confirmada. Postres con atardecer (20:45).", "history": "Cenaréis sobre los muros defensivos que protegían el puerto de Hydra durante la Guerra de la Independencia griega de 1821.", "links": [{"text": "📍 Mapa", "url": "https://goo.gl/maps/53"}, {"text": "🌐 Web Oficial", "url": "https://sunsethydra.com/"}] },
+        { "time": "21:30", "icon": "🚢", "title": "Ferry de Vuelta", "desc": "El barco zarpa a Atenas." },
+        { "time": "22:45", "icon": "🚇", "title": "Llegada y Regreso", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> M1 en Piraeus a Victoria > Trolebús a Kypseli (45 min).<br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow directo al apartamento (~15-20€, 25 min)." }
+      ]
+    },
+    {
+      "date": "2026-07-12", "displayDate": "Domingo 12, Julio", "weather": "☀️ 35°", "recommendedDeparture": "08:40",
+      "highlights": ["Museo Arqueológico", "Misa Católica", "Lago Vouliagmeni"],
+      "steps": [
+        { "time": "07:30", "icon": "⏰", "title": "Despertar", "desc": "Tras la paliza de Hydra, un despertar más relajado." },
+        { "time": "08:40", "icon": "🚶", "title": "Al Museo Arqueológico", "desc": "<strong>OPCIÓN A (Caminando: 15 min):</strong> Bajad por Patission. <br><br><strong>OPCIÓN B (Taxi: ~4-5€, 4 min):</strong> FreeNow." },
+        { "time": "09:00", "icon": "🏺", "title": "Museo Arqueológico", "desc": "Jóvenes gratis. Adultos comprar en web.", "history": "Guarda el mayor tesoro de la antigua Grecia, como la 'Máscara de Agamenón' y el 'Mecanismo de Anticitera' (la primera computadora analógica).", "links": [{"text": "🎟️ Oficial", "url": "https://www.namuseum.gr/en/"}] },
+        { "time": "11:40", "icon": "🚕", "title": "Hacia la Catedral", "desc": "FreeNow a la calle Panepistimiou (~4-5€)." },
+        { "time": "12:00", "icon": "⛪", "title": "Misa en Castellano", "desc": "Catedral de San Dionisio Areopagita." },
+        { "time": "13:30", "icon": "🌳", "title": "Comida en Rozalia", "desc": "Paseo a Exarchia (12 mins). Patio arbolado espectacular.", "links": [{"text": "🌐 Web", "url": "https://rozalia.gr/"}] },
+        { "time": "15:00", "icon": "🚕", "title": "Parada en Boxes (Pit Stop)", "desc": "¡Decisión inteligente! Exarchia y Kypseli son barrios vecinos. Coged un FreeNow (~5€, 5-10 min) para ir rápido al apartamento, quitaros la ropa arreglada de la misa y coger las mochilas, toallas y bañadores." },
+        { "time": "15:45", "icon": "🚕", "title": "Viaje a la Riviera", "desc": "Ya en modo 'playa' y desde el apartamento, pedid un FreeNow directo al Lago Vouliagmeni. Es la mejor forma de cruzar toda Atenas rápido (~25-30€, 40-45 min)." },
+        { "time": "16:40", "icon": "🩱", "title": "Lago Vouliagmeni", "desc": "Comprad los tickets directamente en la taquilla de la entrada principal. Baño termal espectacular.", "history": "Esta piscina natural hundida era una inmensa caverna cuyo techo colapsó. Sus aguas se renuevan constantemente con manantiales termales subterráneos y filtraciones del mar Egeo." },
+        { "time": "20:30", "icon": "🦞", "title": "Cena en Ithaki Restaurant", "desc": "Experiencia de lujo total frente al mar.", "links": [{"text": "📍 Mapa", "url": "https://goo.gl/maps/12qS8GvX5wK9sXzBf6"}] },
+        { "time": "23:00", "icon": "🌃", "title": "Regreso a Casa", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> Bus 122 + Metro M2 a Omonia (1h 30m, muy pesado). <br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow directo a casa (~25-30€, 35 min, recomendado)." }
+      ]
+    },
+    {
+      "date": "2026-07-13", "displayDate": "Lunes 13, Julio", "weather": "☀️ 34°", "recommendedDeparture": "09:45",
+      "highlights": ["Estadio Mármol", "Compras Finales", "Rooftop"],
+      "steps": [
+        { "time": "08:30", "icon": "⏰", "title": "Despertar y Maletas", "desc": "Último día completo. Aprovechad para dejar el equipaje organizado." },
+        { "time": "09:45", "icon": "🚕", "title": "Trayecto al Estadio", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> Trolebús a Syntagma + Caminata por los jardines (35 min). <br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow a la misma puerta (~6-8€, 15 min)." },
+        { "time": "10:30", "icon": "🏟️", "title": "Estadio Panatenaico", "desc": "Comprad la entrada directamente en la taquilla física de la puerta principal.", "history": "Único estadio del mundo construido de mármol blanco. Fue reconstruido para albergar los primeros Juegos Olímpicos de la era moderna en 1896." },
+        { "time": "12:00", "icon": "🛍️", "title": "Compras en el Centro", "desc": "Paseo hacia Plaka/Ermou. Día para gastar el presupuesto en souvenirs (aceite, jabones)." },
+        { "time": "14:00", "icon": "🥘", "title": "Comida de Despedida", "desc": "Para comer cerca de las compras, id a 'Tzitzikas kai Mermigas' en la plaza Syntagma, famoso por darle un toque moderno a la cocina clásica griega.", "links": [{"text": "📍 Mapa", "url": "https://goo.gl/maps/15"}] },
+        { "time": "20:30", "icon": "🌙", "title": "Despedida en Azotea", "desc": "Couleur Locale o MS Roof Garden. Brindis con vistas a la Acrópolis." },
+        { "time": "23:00", "icon": "🚕", "title": "Último regreso a casa", "desc": "<strong>OPCIÓN A (Pase 5 Días):</strong> Trolebús directo desde Syntagma a Kypseli (20 min). <br><br><strong>OPCIÓN B (Taxi):</strong> FreeNow (~6-8€, 12 min)." }
+      ]
+    },
+    {
+      "date": "2026-07-14", "displayDate": "Martes 14, Julio", "weather": "🌙 22°", "recommendedDeparture": "04:00",
+      "highlights": ["Madrugón", "Taxi Aeropuerto", "Regreso a Casa"],
+      "steps": [
+        { "time": "03:30", "icon": "⏰", "title": "Despertar Definitivo", "desc": "Billetes, pasaportes y comprobar apartamento." },
+        { "time": "04:00", "icon": "🚕", "title": "Al Aeropuerto", "desc": "<strong>OPCIÓN A (Bus Público):</strong> Bus nocturno X95 desde Syntagma (1h 15m, 5,50€ p.p.). <br><br><strong>OPCIÓN B (Taxi - MUY RECOMENDADO):</strong> Tarifa nocturna en FreeNow (~45-55€, 35 min)." },
+        { "time": "05:00", "icon": "✈️", "title": "Aeropuerto de Atenas", "desc": "Facturación y desayuno. ¡Buen viaje de vuelta!" }
+      ]
+    }
+  ]
+}

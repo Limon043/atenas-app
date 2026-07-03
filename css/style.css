@@ -1,0 +1,101 @@
+:root {
+    --bg-color: #f4f4f6;
+    --text-main: #1d1d1f;
+    --text-muted: #86868b;
+    --accent: #0071e3;
+    --accent-hover: #0077ED;
+    --gold: #d4af37;
+    --coral: #ff7675;
+    --green: #00b894;
+    --navy-dark: #2d3436;
+    --card-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 20px 45px rgba(9, 132, 227, 0.15);
+    --paper: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Outfit', sans-serif; background-color: var(--bg-color); color: var(--text-main); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.hidden { display: none !important; }
+
+/* SPLASH SCREEN */
+.splash-screen { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 9999; }
+.bg-container { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+.bg-media { width: 100%; height: 100%; object-fit: cover; }
+.overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.8) 100%); }
+.splash-content { text-align: center; color: white; z-index: 1; padding: 20px; }
+.title-main { font-family: 'Playfair Display', serif; font-size: 3.5rem; line-height: 1.1; margin-bottom: 20px; letter-spacing: 2px; }
+.gold-text { color: var(--gold); font-style: italic; }
+.title-main small { font-family: 'Outfit', sans-serif; font-size: 1.2rem; letter-spacing: 5px; opacity: 0.8; }
+.names { font-size: 1.1rem; font-weight: 300; letter-spacing: 3px; margin-bottom: 50px; }
+
+/* BOTONES */
+.btn-glass { background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.3); color: white; padding: 15px 40px; font-size: 1.2rem; border-radius: 30px; cursor: pointer; font-family: 'Outfit', sans-serif; transition: 0.3s; }
+.btn-glass:hover { background: rgba(255, 255, 255, 0.3); transform: translateY(-2px); }
+.btn-primary-huge { background: var(--accent); color: white; border: none; width: 100%; padding: 20px; border-radius: 20px; font-size: 1.3rem; font-weight: 800; cursor: pointer; box-shadow: 0 10px 20px rgba(0, 113, 227, 0.3); transition: transform 0.2s, background 0.2s; }
+.btn-primary-huge:active { transform: scale(0.97); }
+
+/* DASHBOARD */
+.dashboard { min-height: 100vh; padding-bottom: 40px; }
+.glass-header { background: var(--card-bg); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid var(--glass-border); padding: 50px 20px 20px 20px; position: sticky; top: 0; z-index: 100; }
+.greeting { font-size: 1.1rem; color: var(--text-muted); }
+.weather-widget { font-size: 1.5rem; font-weight: 600; text-decoration: none; color: inherit; display: flex; align-items: center; gap: 5px; transition: 0.2s; cursor: pointer; }
+.weather-widget:hover { transform: scale(1.05); }
+.day-select { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--text-main); background: transparent; border: none; outline: none; cursor: pointer; font-weight: 600; appearance: none; -webkit-appearance: none; max-width: 75%; text-overflow: ellipsis; white-space: nowrap; overflow: hidden; }
+.day-select option { font-size: 1rem; font-family: 'Outfit', sans-serif; color: var(--text-main); }
+.content-wrapper { max-width: 600px; margin: 0 auto; padding: 20px; }
+.card { background: var(--card-bg); border: 1px solid var(--glass-border); border-radius: 24px; padding: 25px; box-shadow: var(--shadow); margin-bottom: 30px; }
+.card h3 { font-size: 1.4rem; margin-bottom: 15px; color: var(--navy-dark); }
+.checklist { list-style: none; }
+.checklist li { font-size: 1.1rem; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.05); display: flex; align-items: center; gap: 10px; }
+.check { color: var(--gold); font-weight: bold; }
+.action-zone { text-align: center; margin-top: 40px; }
+.departure-time { color: var(--text-muted); margin-bottom: 10px; font-size: 1.1rem; }
+.departure-time strong { color: var(--text-main); font-size: 1.3rem; }
+
+/* GPS NAVEGADOR E INFO */
+.navigation-view { max-width: 600px; margin: 0 auto; background: var(--bg-color); min-height: 100vh; padding-bottom: 40px; }
+.nav-header { display: flex; align-items: center; padding: 20px; background: var(--card-bg); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--glass-border); }
+.btn-back { background: none; border: none; color: var(--accent); font-size: 1.1rem; font-weight: 600; cursor: pointer; margin-right: 15px; padding: 5px; }
+.steps-container { padding: 20px; }
+.step-card { display: flex; gap: 15px; margin-bottom: 25px; position: relative; }
+.step-card:not(:last-child)::after { content: ''; position: absolute; left: 24px; top: 50px; bottom: -25px; width: 2px; background: #d2d2d7; z-index: 0; }
+.step-icon { width: 50px; height: 50px; background: white; border-radius: 50%; display: grid; place-items: center; font-size: 1.5rem; box-shadow: 0 4px 10px rgba(0,0,0,0.05); position: relative; z-index: 1; flex-shrink: 0; }
+.step-content { background: white; padding: 15px 20px; border-radius: 16px; flex-grow: 1; box-shadow: var(--shadow); }
+.step-time { font-size: 0.9rem; font-weight: 800; color: var(--accent); margin-bottom: 5px; display: block; }
+.step-title { font-size: 1.2rem; margin-bottom: 5px; color: var(--text-main); font-weight: 600;}
+.step-desc { font-size: 1rem; color: var(--text-muted); line-height: 1.4; }
+
+/* PRESUPUESTO */
+.budget-form-row-app { display: grid; gap: 10px; }
+.budget-input { padding: 14px; border-radius: 12px; border: 1px solid #d2d2d7; font-family: inherit; font-size: 1rem; width: 100%; background: white; }
+.budget-kpi-card { padding: 20px; margin-bottom: 0 !important; }
+.kpi-label { font-size: 0.8rem; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+.kpi-value { font-size: 2.2rem; font-weight: 800; color: var(--navy-dark); margin: 5px 0; }
+.kpi-value.green { color: var(--green); }
+.kpi-value.warn { color: var(--coral); }
+.kpi-sub { font-size: 0.85rem; color: var(--text-muted); line-height: 1.4; }
+.budget-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.budget-table td { padding: 12px 4px; border-bottom: 1px solid var(--line); text-align: left; }
+.budget-table td:last-child { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.exp-item { background: white; padding: 16px; border-radius: 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 15px rgba(0,0,0,0.03); border: 1px solid var(--line); }
+.exp-del { background: #ffe3e3; color: var(--coral); border: none; border-radius: 10px; padding: 8px 12px; cursor: pointer; font-weight: bold; transition: 0.2s;}
+.exp-del:active { transform: scale(0.9); }
+
+/* ENLACES / LINKS */
+.step-links { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.link-btn { display: inline-block; background: #f0f0f5; color: var(--accent); padding: 8px 14px; border-radius: 10px; font-size: 0.9rem; font-weight: 600; border: 1px solid #e0e0e6; text-decoration: none;}
+
+/* MODAL HISTORIA */
+.modal { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0,0,0,0.6); z-index: 2000; display: flex; justify-content: center; align-items: center; backdrop-filter: blur(5px); }
+.modal-content { background: var(--paper); padding: 30px; border-radius: 24px; max-width: 500px; width: 90%; position: relative; box-shadow: var(--shadow-hover); max-height: 80vh; overflow-y: auto; }
+.close-modal { position: absolute; top: 15px; right: 20px; font-size: 1.8rem; cursor: pointer; color: var(--text-muted); font-weight: bold; transition: 0.2s;}
+.close-modal:hover { color: var(--coral); }
+.modal-content h3 { color: var(--gold); margin-bottom: 15px; font-family: 'Playfair Display', serif; font-size: 1.8rem; line-height: 1.2;}
+.modal-content p { color: var(--text-main); line-height: 1.6; font-size: 1.05rem; }
+
+/* ANIMACIONES */
+.fade-out { opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0.5s ease; }
+.fade-in { animation: fadeIn 0.8s ease forwards; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }

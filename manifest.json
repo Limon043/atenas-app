@@ -1,0 +1,16 @@
+{
+  "name": "Atenas Deluxe 2026",
+  "short_name": "Atenas",
+  "description": "Nuestra guía de viaje personal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f4f6",
+  "theme_color": "#0071e3",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3884/3884305.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

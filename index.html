@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Atenas Deluxe 2.0</title>
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0071e3">
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/3884/3884305.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="splash-screen" class="splash-screen">
+        <div class="bg-container">
+            <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=1000&q=80" alt="Acrópolis" class="bg-media">
+            <div class="overlay"></div>
+        </div>
+        <div class="splash-content">
+            <h1 class="title-main">ATENAS<br><span class="gold-text">DELUXE</span><br><small>2026</small></h1>
+            <div class="names">Daniel · Arantxa · Eva</div>
+            <button id="btn-enter" class="btn-glass">Desbloquear Guía</button>
+        </div>
+    </div>
+
+    <main id="dashboard" class="dashboard hidden">
+        <header class="glass-header">
+            <p class="greeting">Buenos días, <strong>Familia</strong></p>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 5px;">
+                <select id="day-selector" class="day-select"></select>
+                <a href="https://www.meteoblue.com/es/tiempo/semana/atenas_grecia_264371" target="_blank" class="weather-widget" title="Ver en Meteoblue">
+                    <span id="weather-text">☀️ --°</span> <span style="font-size: 0.8rem; opacity: 0.6;">🔗</span>
+                </a>
+            </div>
+        </header>
+
+        <div class="content-wrapper">
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <button id="btn-info" class="btn-glass" style="flex:1; background: var(--card-bg); color: var(--navy-dark); border-color: var(--glass-border); padding: 10px; border-radius: 12px; font-size: 1rem;">ℹ️ Info Útil</button>
+                <button id="btn-fotos" class="btn-glass" style="flex:1; background: var(--card-bg); color: var(--navy-dark); border-color: var(--glass-border); padding: 10px; border-radius: 12px; font-size: 1rem;">📸 Fotos</button>
+            </div>
+
+            <section class="card">
+                <h3>Hoy visitaréis</h3>
+                <ul class="checklist"></ul>
+            </section>
+
+            <div class="action-zone">
+                <p class="departure-time">Salida recomendada: <strong>--:--</strong></p>
+                <button id="btn-start-day" class="btn-primary-huge">▶ COMENZAR EL DÍA</button>
+                <button id="btn-open-budget" class="btn-glass" style="margin-top: 15px; width: 100%; color: var(--text-main); border-color: #d2d2d7;">💶 Panel de Presupuesto</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="navigation-view" class="navigation-view hidden">
+        <header class="nav-header">
+            <button id="btn-back" class="btn-back">← Volver</button>
+            <h2>Ruta de Hoy</h2>
+        </header>
+        <div id="steps-container" class="steps-container"></div>
+    </div>
+
+    <div id="info-view" class="navigation-view hidden">
+        <header class="nav-header">
+            <button id="btn-back-info" class="btn-back">← Volver</button>
+            <h2>Información Práctica</h2>
+        </header>
+        <div class="steps-container">
+            <div class="card" style="border-left: 5px solid var(--accent); margin-bottom: 20px;">
+                <h3 style="color: var(--accent); margin-bottom: 10px;">🚇 Transporte</h3>
+                <p style="margin-bottom: 10px;"><strong>App de Taxi:</strong> Usad siempre <b>FreeNow</b> o <b>Uber</b> para fijar el precio.</p>
+                <p style="margin-bottom: 10px;"><strong>Pase de 5 Días (Recomendado):</strong> Comprad la tarjeta Ath.ena de 5 días por 8,20€ en cualquier máquina. Os dará viajes ilimitados y es mucho más rentable y cómodo que ir comprando billetes sueltos.</p>
+                <a href="https://www.stasy.gr/en/timetables/" target="_blank" class="link-btn">🗺️ Ver Mapas Metro</a>
+            </div>
+            
+            <div class="card" style="border-left: 5px solid var(--coral); margin-bottom: 20px;">
+                <h3 style="color: var(--coral); margin-bottom: 10px;">🚨 Emergencias</h3>
+                <p style="margin-bottom: 10px;"><strong>112:</strong> Número Europeo (Inglés/Español).</p>
+                <p><strong>Hospital Evangelismos:</strong> El mejor hospital público y céntrico para turistas.</p>
+            </div>
+            
+            <div class="card" style="border-left: 5px solid var(--gold);">
+                <h3 style="color: var(--gold); margin-bottom: 15px;">🗣️ Diccionario Express</h3>
+                <ul style="list-style: none; padding: 0; line-height: 1.8;">
+                    <li><strong>Sí:</strong> Né (Ναι) <em style="color:var(--coral); font-size:0.85rem;">(¡Cuidado, suena a no!)</em></li>
+                    <li><strong>No:</strong> Óchi (Όχι)</li>
+                    <li><strong>Hola / Adiós:</strong> Yassas (Plural)</li>
+                    <li><strong>Buenos días/noches:</strong> Kaliméra / Kalispéra</li>
+                    <li><strong>Gracias / Por favor:</strong> Efcharistó / Parakaló</li>
+                    <li><strong>La cuenta:</strong> To logariasmó, parakaló</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="photos-view" class="navigation-view hidden">
+        <header class="nav-header">
+            <button id="btn-back-photos" class="btn-back">← Volver</button>
+            <h2>Plan Fotográfico</h2>
+        </header>
+        <div class="steps-container">
+            <div class="card" style="margin-bottom: 20px;">
+                <h3 style="margin-bottom: 15px;">Mejores Escenarios</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 10px 0; border-bottom: 1px solid #eee;"><strong>🏛️ Acrópolis (18:30):</strong> Piedra naranja, sombras suaves.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #eee;"><strong>🌺 Barrio de Plaka:</strong> Buganvillas y escaleras de Anafiotika.</li>
+                    <li style="padding: 10px 0; border-bottom: 1px solid #eee;"><strong>🌄 Licabeto (19:45):</strong> Llegad 30 mins antes de la puesta de sol.</li>
+                    <li style="padding: 10px 0;"><strong>🏟️ Estadio (10:45):</strong> Jugad con la simetría del mármol.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="budget-view" class="navigation-view hidden">
+        <header class="nav-header">
+            <button id="btn-back-budget" class="btn-back">← Volver</button>
+            <h2>Finanzas</h2>
+        </header>
+        <div class="steps-container">
+            <div class="card" style="margin-bottom: 20px;">
+                <h3 style="margin-bottom: 15px; font-size: 1.2rem;">Añadir Ticket Extra</h3>
+                <div class="budget-form-row-app">
+                    <select id="b-day" class="budget-input">
+                        <option value="2026-07-08">08/07 (360 Bar)</option>
+                        <option value="2026-07-09">09/07 (Scholarchio)</option>
+                        <option value="2026-07-10">10/07 (Diporto)</option>
+                        <option value="2026-07-11">11/07 (Sunset Rest.)</option>
+                        <option value="2026-07-12">12/07 (Rozalia/Ithaki)</option>
+                        <option value="2026-07-13">13/07 (Despedida)</option>
+                        <option value="2026-07-14">14/07 (Aeropuerto)</option>
+                    </select>
+                    <select id="b-category" class="budget-input">
+                        <option>Comida</option><option>Cena</option><option>Transporte</option>
+                        <option>Entradas</option><option>Rooftop</option><option>Souvenirs</option><option>Extra</option>
+                    </select>
+                    <input type="text" id="b-concept" placeholder="¿En qué hemos gastado?" class="budget-input">
+                    <div style="display: flex; gap: 10px;">
+                        <input type="number" id="b-amount" placeholder="Importe €" step="0.01" class="budget-input" style="flex: 1;">
+                        <button id="btn-add-expense" class="btn-primary-huge" style="padding: 12px; width: auto; font-size: 1rem;">Guardar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: grid; gap: 15px; margin-bottom: 25px;">
+                <div class="card budget-kpi-card">
+                    <div class="kpi-label">Disponible restante</div>
+                    <div class="kpi-value" id="kpi-rem">-- €</div>
+                    <div class="kpi-sub">De los 2500€ totales, descontando fijos y extras.</div>
+                </div>
+                <div class="card budget-kpi-card">
+                    <div class="kpi-label">Comida restante hoy</div>
+                    <div class="kpi-value" id="kpi-food">-- €</div>
+                    <div class="kpi-sub" id="food-label">--</div>
+                </div>
+            </div>
+
+            <div id="expense-list" style="margin-bottom: 25px;"></div>
+        </div>
+    </div>
+
+    <div id="history-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <h3 id="modal-title">Título</h3>
+            <p id="modal-text">Texto de historia...</p>
+        </div>
+    </div>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(registration => console.log('PWA Lista para instalar!'))
+                    .catch(err => console.log('PWA Error: ', err));
+            });
+        }
+    </script>
+    <script src="js/app.js"></script>
+</body>
+</html>
